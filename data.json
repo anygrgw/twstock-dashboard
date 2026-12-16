@@ -1,13 +1,13 @@
 {
  "count": 51,
- "dataDateLatest": "115/12/15",
+ "dataDateLatest": "115/12/16",
  "dataDateOldest": "115/12/15",
- "fetchedAt": "2026-12-16 11:12:18+0800",
+ "fetchedAt": "2026-12-17 02:23:29+0800",
  "index": {
-  "date": "20261215",
-  "value": 36102.06
+  "date": "20261216",
+  "value": 36866.52
  },
- "peMedian": 20.36,
+ "peMedian": 20.46,
  "source": "TWSE BWIBBU_ALL / STOCK_DAY_ALL；TPEx peratio_analysis / daily_close_quotes",
  "stocks": {
   "1503": {
@@ -211,23 +211,23 @@
    "yield": 2.68
   },
   "3131": {
-   "close": 1170.0,
-   "closeDate": "1151215",
+   "close": 1200.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "弘塑",
-   "pb": 7.61,
-   "pe": 20.1,
-   "peDate": "1151215",
-   "yield": 3.94
+   "pb": 7.81,
+   "pe": 20.61,
+   "peDate": "1151216",
+   "yield": 3.84
   },
   "3163": {
-   "close": 320.5,
-   "closeDate": "1151215",
+   "close": 321.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "波若威",
-   "pb": 8.85,
-   "pe": 43.31,
-   "peDate": "1151215",
+   "pb": 8.86,
+   "pe": 43.38,
+   "peDate": "1151216",
    "yield": 1.09
   },
   "3189": {
@@ -251,14 +251,14 @@
    "yield": 3.9
   },
   "3324": {
-   "close": 765.0,
-   "closeDate": "1151215",
+   "close": 785.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "雙鴻",
-   "pb": 4.79,
-   "pe": 17.19,
-   "peDate": "1151215",
-   "yield": 1.56
+   "pb": 4.92,
+   "pe": 17.64,
+   "peDate": "1151216",
+   "yield": 1.52
   },
   "3443": {
    "close": 6005.0,
@@ -281,24 +281,24 @@
    "yield": 0.42
   },
   "3491": {
-   "close": 1430.0,
-   "closeDate": "1151215",
+   "close": 1470.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "昇達科",
-   "pb": 20.98,
-   "pe": 95.78,
-   "peDate": "1151215",
-   "yield": 0.48
+   "pb": 21.57,
+   "pe": 98.46,
+   "peDate": "1151216",
+   "yield": 0.46
   },
   "3529": {
-   "close": 3215.0,
-   "closeDate": "1151215",
+   "close": 3520.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "力旺",
-   "pb": 58.17,
-   "pe": 100.97,
-   "peDate": "1151215",
-   "yield": 0.64
+   "pb": 63.69,
+   "pe": 110.55,
+   "peDate": "1151216",
+   "yield": 0.58
   },
   "3583": {
    "close": 350.5,
@@ -311,14 +311,14 @@
    "yield": 1.64
   },
   "3587": {
-   "close": 155.5,
-   "closeDate": "1151215",
+   "close": 160.5,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "閎康",
-   "pb": 1.78,
-   "pe": 18.87,
-   "peDate": "1151215",
-   "yield": 2.71
+   "pb": 1.84,
+   "pe": 19.48,
+   "peDate": "1151216",
+   "yield": 2.62
   },
   "3661": {
    "close": 4090.0,
@@ -331,14 +331,14 @@
    "yield": 0.8
   },
   "3680": {
-   "close": 346.5,
-   "closeDate": "1151215",
+   "close": 361.5,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "家登",
-   "pb": 2.65,
-   "pe": 19.52,
-   "peDate": "1151215",
-   "yield": 1.99
+   "pb": 2.76,
+   "pe": 20.37,
+   "peDate": "1151216",
+   "yield": 1.91
   },
   "4585": {
    "close": 206.5,
@@ -371,24 +371,24 @@
    "yield": 5.09
   },
   "4966": {
-   "close": 345.0,
-   "closeDate": "1151215",
+   "close": 356.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "譜瑞-KY",
-   "pb": 1.17,
-   "pe": 12.06,
-   "peDate": "1151215",
-   "yield": 5.16
+   "pb": 1.2,
+   "pe": 12.45,
+   "peDate": "1151216",
+   "yield": 5.0
   },
   "4979": {
-   "close": 241.0,
-   "closeDate": "1151215",
+   "close": 240.5,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "華星光",
-   "pb": 7.19,
-   "pe": 35.18,
-   "peDate": "1151215",
-   "yield": 0.89
+   "pb": 7.18,
+   "pe": 35.11,
+   "peDate": "1151216",
+   "yield": 0.9
   },
   "5269": {
    "close": 1070.0,
@@ -401,64 +401,64 @@
    "yield": 4.24
   },
   "5274": {
-   "close": 10600.0,
-   "closeDate": "1151215",
+   "close": 11660.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "信驊",
-   "pb": 44.55,
-   "pe": 68.29,
-   "peDate": "1151215",
-   "yield": 0.76
+   "pb": 49.01,
+   "pe": 75.12,
+   "peDate": "1151216",
+   "yield": 0.69
   },
   "6104": {
-   "close": 59.6,
-   "closeDate": "1151215",
+   "close": 62.4,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "創惟",
-   "pb": 2.43,
-   "pe": 12.63,
-   "peDate": "1151215",
-   "yield": 7.55
+   "pb": 2.54,
+   "pe": 13.22,
+   "peDate": "1151216",
+   "yield": 7.21
   },
   "6187": {
-   "close": 672.0,
-   "closeDate": "1151215",
+   "close": 688.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "萬潤",
-   "pb": 6.07,
-   "pe": 28.72,
-   "peDate": "1151215",
-   "yield": 1.74
+   "pb": 6.22,
+   "pe": 29.4,
+   "peDate": "1151216",
+   "yield": 1.69
   },
   "6188": {
-   "close": 45.8,
-   "closeDate": "1151215",
+   "close": 46.35,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "廣明",
-   "pb": 1.0,
-   "pe": 19.57,
-   "peDate": "1151215",
-   "yield": 6.99
+   "pb": 1.02,
+   "pe": 19.81,
+   "peDate": "1151216",
+   "yield": 6.9
   },
   "6223": {
-   "close": 3700.0,
-   "closeDate": "1151215",
+   "close": 3810.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "旺矽",
-   "pb": 19.95,
-   "pe": 64.98,
-   "peDate": "1151215",
-   "yield": 0.59
+   "pb": 20.54,
+   "pe": 66.91,
+   "peDate": "1151216",
+   "yield": 0.58
   },
   "6274": {
-   "close": 553.0,
-   "closeDate": "1151215",
+   "close": 570.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "台燿",
-   "pb": 5.89,
-   "pe": 19.39,
-   "peDate": "1151215",
-   "yield": 1.36
+   "pb": 6.07,
+   "pe": 19.99,
+   "peDate": "1151216",
+   "yield": 1.32
   },
   "6285": {
    "close": 211.5,
@@ -491,14 +491,14 @@
    "yield": 0.12
   },
   "6643": {
-   "close": 292.0,
-   "closeDate": "1151215",
+   "close": 321.0,
+   "closeDate": "1151216",
    "market": "上櫃",
    "name": "M31",
-   "pb": 5.97,
-   "pe": 200.0,
-   "peDate": "1151215",
-   "yield": 0.41
+   "pb": 6.56,
+   "pe": 219.86,
+   "peDate": "1151216",
+   "yield": 0.37
   },
   "6669": {
    "close": 1370.0,
